@@ -1,16 +1,17 @@
+# ELEC 4 - Python Programming
 
-# ELEC 4 – Python Programming
-
-**Student:** Ma. Jamaica LJ J. Lago  
-**Section:** IV-BSIT A  
-**Course:** ELEC 4 – Python Programming  
-**Set:** Set 1 (P1–P4)
+**Student:** Ma. Jamaica LJ J. Lago
+**Section:** IV-BSIT A
+**Course:** ELEC 4 - Python Programming
+**Sets:** Set 1 (P1-P4) and Set 2 (P5-P8)
 
 ## About This Repository
 
-This repository contains my individual Python programming activities for Set 1.
+This repository contains my individual Python programming activities for Set 1 and Set 2.
 
-The activities demonstrate functions, modules, lists and sets, and exception handling.
+Set 1 demonstrates functions, modules, lists and sets, and exception handling.
+
+Set 2 demonstrates file handling, recursion, object-oriented programming, inheritance, and polymorphism.
 
 ## Set 1 Activities
 

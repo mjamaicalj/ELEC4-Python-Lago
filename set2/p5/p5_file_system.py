@@ -1,7 +1,7 @@
 # Full name: Ma. Jamaica LJ J. Lago
-# Section: [Your section]
+# Section: IV-BSIT A
 # Activity: P5 - Student Information File System
-# Date: [Date]
+# Date: November 22, 2026
 
 import csv
 from pathlib import Path

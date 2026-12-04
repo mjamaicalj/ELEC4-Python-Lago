@@ -12,6 +12,7 @@ class Person:
     def introduce(self):
         return f"My name is {self.name}. I am {self.age} years old."
 
+
 class Student(Person):
     def __init__(self, name, age, course):
         super().__init__(name, age)
@@ -37,10 +38,22 @@ if __name__ == "__main__":
     print("Prepared by: Ma. Jamaica LJ J. Lago")
 
     student = Student("Ma. Jamaica LJ Lago", 22, "BS Information Technology")
-    teacher = Teacher("Carl Patrick Ferre", 24, "Python Programming")
+    teacher = Teacher("Carl Patrick Ferrer", 24, "Python Programming")
 
-    print("\nStudent")
-    print(student.introduce())
+    # Store Student and Teacher objects in one list.
+    people = [student, teacher]
 
-    print("\nTeacher")
-    print(teacher.introduce())
+    # Demonstrate polymorphism using a loop.
+    for person in people:
+        print(f"\n{type(person).__name__}")
+        print(person.introduce())
+
+
+# Explanation:
+# Inheritance allows Student and Teacher to reuse the attributes
+# and methods of the Person class.
+# Both child classes use super() to initialize their name and age.
+# Each child class overrides introduce() to provide its own introduction.
+# Polymorphism is demonstrated by storing different objects in one list
+# and calling introduce() through a loop.
+# The same method call produces different results depending on the object.
